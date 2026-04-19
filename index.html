@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 4 - Dashboard Móvil</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <div class="container mt-5">
+        <h2 class="mb-4">Dashboard de Usuarios</h2>
+
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre del Usuario</th>
+                        <th>Estado</th>
+                        <th>Acción</th> </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1024</td>
+                        <td>Alex Rivera</td>
+                        <td><span class="badge bg-success">Activo</span></td>
+                        <td>
+                            <button 
+                                class="btn btn-primary btn-sm" 
+                                data-bs-toggle="offcanvas" 
+                                data-bs-target="#detalleInferior">
+                                Ver Detalles
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <nav aria-label="Navegación de dashboard">
+            <ul class="pagination justify-content-start">
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="offcanvas offcanvas-bottom bg-dark text-white" id="detalleInferior" tabindex="-1" style="height: 50vh;">
+        <div class="offcanvas-header border-bottom border-secondary">
+            <h5 class="offcanvas-title" id="offcanvasBottomLabel">Detalles del Perfil</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        
+        <div class="offcanvas-body">
+            <div class="text-center">
+                <p class="fs-5">Detalles completos del usuario</p>
+                <hr class="border-secondary">
+                <p>Aquí puedes visualizar información extendida que no cabe en la tabla móvil, como registros de actividad, correos electrónicos o configuraciones avanzadas.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
